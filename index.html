@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unnati Prabtani- Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad390);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #2c3e50;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header img.profile-pic {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-bottom: 15px;
+    }
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    nav {
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff7eb3;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #ff758c;
+      font-size: 2em;
+      border-bottom: 2px solid #555;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+    .projects, .skills, .achievements, .certificates {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+    }
+    .card h3 {
+      margin-top: 10px;
+      color: #ff758c;
+    }
+    .card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    ul {
+      padding-left: 20px;
+      text-align: left;
+    }
+    footer {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #ffe082;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    a.project-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profileun.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>Unnati Prabtani</h1>
+    <p>B.Tech Student | Aspiring Cybersecurity Specialist</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am <b>Unnati Prabtani</b>, a dedicated B.Tech student with a strong interest in <b>Cybersecurity</b>.  
+      My passion lies in safeguarding digital systems, identifying vulnerabilities, and building secure applications.
+    </p>
+    <p>
+      I am currently exploring <b>network security, ethical hacking, and penetration testing</b>.  
+      Alongside cybersecurity, I also enjoy web development and problem-solving, which helps me in creating secure and scalable applications.
+    </p>
+    <p>
+      My vision is to become a cybersecurity professional who can contribute to preventing cyber threats and protecting critical digital infrastructures.  
+      I believe in continuous learning and staying updated with the latest advancements in security technologies.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Cybersecurity</h3>
+        <ul>
+          <li>Ethical Hacking Basics</li>
+          <li>Network Security</li>
+          <li>Penetration Testing</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Programming</h3>
+        <ul>
+          <li>Python (Flask, Tkinter)</li>
+          <li>Java (Spring Boot)</li>
+          <li>C / C++</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Web Development</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Secure Authentication</li>
+          <li>Database Management (MySQL)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="achievements">
+      <div class="card">
+        <ul>
+          <li>Participated in Summer Bootcamp</li>
+          <li>Completed 15-day Internship in Python</li> 
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="certificates">
+      <div class="card">
+        <img src="complitioninternship.jpg" alt="Cybersecurity Certificate">
+        <h3>Internship Completion</h3>
+      </div>
+      <div class="card">
+        <img src="joining.jpg" alt="Internship Certificate">
+        <h3>Internship Joining</h3>
+      </div>
+      <div class="card">
+        <img src="appriciation.jpg" alt="Cybersecurity Certificate">
+        <h3>Appreciation Certificate</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Goals -->
+  <section id="goals">
+    <h2>🎯 Career Goals</h2>
+    <p>🚀 Grow as a skilled AI & Web Developer.</p>
+    <p>💡 Build real-world projects with impact.</p>
+    <p>📚 Keep learning new tools & frameworks.</p>
+    <p>🌐 Contribute to open-source communities.</p>
+    <p>📱 Create scalable and user-friendly apps.</p>
+    <p>☁️ Master cloud deployment & DevOps.</p>
+    <p>🤝 Improve teamwork and communication skills.</p>
+    <p>🏆 Become a reliable and innovative engineer.</p>
+  </section>
+
+  <!-- 🌟 Motivation -->
+  <section id="testimonials">
+    <h2>🌟 Motivation</h2>
+    <blockquote>
+      "The best way to predict the future is to create it." – Abraham Lincoln
+    </blockquote>
+  </section>
+
+  <!-- 📩 Contact -->
+  <section id="contact">
+    <h2>📩 Contact Me</h2>
+    <p>Email: <a href="mailto:unnatibarot07@gmail.com">unnatibarot07@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/unnati266" target="_blank">github.com/unnati266</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Unnati Prabtani | Portfolio</p>
+  </footer>
+</body>
+</html>
